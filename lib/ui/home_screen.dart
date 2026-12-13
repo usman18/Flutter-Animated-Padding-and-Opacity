@@ -1,13 +1,14 @@
-import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
+import 'package:material_ui/material_ui.dart';
 
 class HomeScreen extends StatefulWidget {
+  const HomeScreen({super.key});
+
   @override
-  _HomeScreenState createState() => _HomeScreenState();
+  State<HomeScreen> createState() => _HomeScreenState();
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  List<ItemModel> _items = [];
+  final List<ItemModel> _items = [];
 
 
   @override
@@ -73,7 +74,7 @@ class ListItem extends StatelessWidget {
 
   final bool isSelected;
 
-  const ListItem({Key key, this.isSelected = false}) : super(key: key);
+  const ListItem({super.key, this.isSelected = false});
 
   @override
   Widget build(BuildContext context) {
